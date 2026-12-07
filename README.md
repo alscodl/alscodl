@@ -1,14 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B53,100:486581&height=210&section=header&text=Hello,%20I'm%20Chaemin%20👋&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Human%20AI%20Engineering%20Student&descAlignY=57&descSize=17&descColor=e0eaf3" width="100%" />
+<h1>CHAEMIN <span>✦</span></h1>
+<p><strong>HUMAN AI ENGINEERING</strong></p>
+<p>아이디어를 사용자에게 필요한 서비스로 연결하는 과정을 배우고 있습니다.</p>
 
-<br/>
+<img src="https://img.shields.io/badge/FRONTEND-React%20%7C%20JavaScript-355C7D?style=flat-square" alt="Frontend"/>
+<img src="https://img.shields.io/badge/AI%20%26%20DATA-Exploring-6C8EAD?style=flat-square" alt="AI and Data"/>
+<img src="https://img.shields.io/badge/CLOUD-Learning-8AA6A3?style=flat-square" alt="Cloud learning"/>
 
-<a href="https://github.com/alscodl">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+<p><a href="https://github.com/alscodl">GitHub · alscodl</a></p>
 
 </div>
+
+---
 
 ## 👋 About Me
 
