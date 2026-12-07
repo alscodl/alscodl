@@ -26,11 +26,11 @@
 
 ## 🚀 Featured Projects
 
-| 프로젝트 | 주요 내용 | 프로젝트에서 사용한 기술 및 도구 |
+| 프로젝트 | 주요 내용 | 프로젝트 기술 및 도구 |
 |---|---|---|
-| [PREP](https://github.com/alscodl/PREP-FE) | 헬스케어·웰니스 서비스 아이디어의 시장성과 규제 적합성을 사전 진단하는 웹 서비스. 건강 분야 API 10종 조사 및 카탈로그 제작, 경쟁 서비스 데이터 조사, 입력 화면 구성, AI 코딩 도구를 활용한 코드 초안 생성 후 백엔드 연동·동작 확인. 졸업 프로젝트 우수상 | NCP 검색어 트렌드 API, Excel, Claude, GitHub |
-| [멋사가계부](https://github.com/alscodl/CLD09-Project1-Group4) | 멋쟁이사자처럼 클라우드 과정 팀 프로젝트 | React, TypeScript, Spring Boot, MySQL, Docker |
-| [JAGABI](https://github.com/alscodl/Zagabi-FrontEnd) | 가치관을 기록하고 탐색하는 웹 서비스 | HTML, CSS, JavaScript |
+| [PREP](https://github.com/alscodl/PREP-FE) | **창업 아이디어 사전 검진 서비스**<br>헬스케어·웰니스 분야의 창업 아이디어를 입력받아 시장성, 실현 가능성, 규제 및 지원 정보를 검토하도록 돕는 졸업 프로젝트.<br>**담당:** 건강 분야 API 10종 조사 및 인증·호출 조건을 정리한 API 카탈로그 제작, 여성 건강·뷰티 분야 경쟁 서비스 조사 및 데이터 정리, 단계별 입력 화면 구성과 입력값 유지 흐름 작업, AI 코딩 도구로 작성한 코드 초안 검토·수정 및 백엔드 연동 테스트.<br>**성과:** 졸업 프로젝트 우수상 | JavaScript, React(프로젝트), NCP 검색어 트렌드 API, Excel, Claude, GitHub |
+| [멋사가계부](https://github.com/alscodl/CLD09-Project1-Group4) | **가계부 웹 서비스**<br>React 프론트엔드와 Spring Boot API, MySQL을 연결해 지출 정보를 관리하는 팀 프로젝트.<br>Docker Compose로 프론트엔드·백엔드·데이터베이스 실행 환경을 구성하고, Nginx 리버스 프록시 및 GitHub Actions 배포 워크플로를 포함한 서비스 구조를 구성. | React, TypeScript, Spring Boot, Spring Data JPA, MySQL, Docker Compose, Nginx, GitHub Actions |
+| [JAGABI](https://github.com/alscodl/Zagabi-FrontEnd) | **가치관 기록·탐색 웹 서비스**<br>사용자가 중요하게 생각하는 가치관을 돌아보고 기록할 수 있도록 기획한 멋쟁이사자처럼 대학 중앙 해커톤 팀 프로젝트.<br>랜딩, 로그인·회원가입, 가치관, 일기, 탐색, 대시보드 등 서비스 화면을 구성하고 HTML·CSS·JavaScript로 화면 및 기본 인터랙션 구현. | HTML5, CSS3, JavaScript, Git, GitHub |
 
 ## 🏆 Awards
 
@@ -39,12 +39,13 @@
 
 ## 📚 Activities
 
-### 인공지능·클라우드 활용 강의 지원 서비스 
+### 인공지능·클라우드 활용 강의 지원 서비스
 - 기간: 2024.04
-- 청각 장애 대학생의 실시간 강의 이해를 돕기 위한 강의 지원 웹 서비스 기획
-- Figma를 활용해 강의 자료, 실시간 음성 텍스트, 필기 노트, 키워드 영역을 통합한 화면 설계
-- 노트 작성, 강의 자료 표시, 생성형 AI 기반 핵심 키워드 표시 및 파일 다운로드 기능 구현
-- 4인 팀 프로젝트 · 우수상
+- **목표:** 청각장애 대학생이 강의 내용을 실시간 텍스트로 확인하고 핵심 정보를 놓치지 않도록 돕는 강의 지원 서비스 기획
+- **화면 설계:** Figma로 강의 자료, 실시간 음성 텍스트, 개인 필기 노트, 핵심 키워드 영역을 한 화면에 배치
+- **기능 작업:** 강의 자료 표시, 노트 작성 및 파일 다운로드, 생성형 AI를 활용한 핵심 키워드 강조 기능 구현
+- **확장 구상:** 음성 인식 결과를 실시간으로 제공하고 대학 강의 사이트와 연동하는 방향 제안
+- 4인 팀 프로젝트 · 2024 SW중심대학사업 서비스·콘텐츠 활용 사례 공모전 우수상
 
 ### AI 데이터 분석 부트캠프 
 - 기간: 2023.06 ~ 2023.08
