@@ -4,6 +4,8 @@
 <p><strong>HUMAN AI ENGINEERING</strong></p>
 <p>아이디어를 사용자에게 필요한 서비스로 연결하는 과정을 배우고 있습니다.</p>
 
+<img src="https://img.shields.io/badge/JAVA-Programming-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/SPRING%20BOOT-Backend-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
 <img src="https://img.shields.io/badge/WEB-HTML%20%7C%20CSS%20%7C%20JavaScript-355C7D?style=flat-square" alt="Web basics"/>
 <img src="https://img.shields.io/badge/CLOUD-Learning-8AA6A3?style=flat-square" alt="Cloud learning"/>
 
@@ -69,9 +71,14 @@
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
 </div>
 
-**Currently Learning · Cloud & Backend**
+**Backend · Learning & Project Exposure**
 <div>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
+</div>
+
+**Cloud · Currently Learning**
+<div>
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
 <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS"/>
@@ -94,7 +101,7 @@
 - 네트워크 기초와 클라우드 인프라 구성
 - AWS 주요 서비스 및 아키텍처 설계
 - Docker 기반 컨테이너 환경
-- Java 및 Spring Boot 기초
+- Java 및 Spring Boot 기초와 백엔드 개발 흐름
 
 ## 📮 Contact
 
